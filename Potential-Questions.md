@@ -1,4 +1,7 @@
 # Potential Final Project Questions
+## Constraints
+1.  It should be a small question, not requiring a massive, complex answer.
+2.  It should be answerable with the use of data.
 ## Requirements
 1.  Goals: What are you trying to use data science to do? What decision are you informing?
 2.  Prior Knowledge: What do you know or assume beforehand? Why?
