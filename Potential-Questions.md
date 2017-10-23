@@ -6,3 +6,9 @@
 4.  Models: How may you represent your objects of analysis?
 5.  Choices: What options exist for the decision you are informing?
 6.  Outcomes: Given these choices, what are the outcomes of deciding on a given choice?
+
+
+## Questions
+1.  TBD
+2.  TBD
+3.  TBD
