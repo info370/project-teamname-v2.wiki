@@ -12,6 +12,8 @@
 
 
 ## Questions
-1.  TBD
-2.  TBD
-3.  TBD
+###  Question 1
+
+###  Question 2
+
+###  Question 3
