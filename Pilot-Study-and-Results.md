@@ -4,7 +4,11 @@ Uncertainty: It is uncertain to show whether the quality of the game actually re
 
 Pilot Study:  Cross-reference pre-orders to see how they actually relate to ratings, or if there are other factors which determine pre-order number.
 
+Files Used for Pilot: VGDataScrapeage.rmd & Video Game Presale Orders Pilot Study.rmd
+
 Results: 
+* The dataset that can be made from preorder sales and rating is massive. Trying to segment out a subset for the use of a pilot study proved to be rather difficult, as we were pulling data from two sources VGChartz and Metacritic. Trying to cross-reference these sources into one dataset proved to be more work than we anticipated for the time we had to conduct the pilot study. We did manage to create data collection tools for both sites, but there is a large amount of behind the scenes work that will need to be done to combine them.
+* Despite the hiccups, we did find reason to believe that there is a relationship between presales and reviews of games. For example Super Mario Odyssey was number 2 on the presales list for the week of September 16th and netted a very respectable score of 97 on Metacritic.  
 
 
 ## Can a general trend be found of when certain types of crimes occur, and can that be used to inform the public of areas to avoid at certain times?
