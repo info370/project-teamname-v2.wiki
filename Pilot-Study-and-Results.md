@@ -8,8 +8,12 @@ Results:
 
 
 ## Can a general trend be found of when certain types of crimes occur, and can that be used to inform the public of areas to avoid at certain times?
-Uncertainty: INSERT KEY UNCERTAINTY HERE
+Uncertainty: The data available exists as 911 dispatches and initial police reports. That means the alleged crimes detailed in these reports are described and classified either by the person calling 911 or the opinion of the officer who is dispatched, meaning the data may misrepresent if there was a crime and what the crime was.
 
-Pilot Study
+Pilot Study: Seattle Crime Data: we focused on the first bullet point regarding mismatches in reporting crimes via 911 between the caller and the office. see R notebook in repo
 
 Results: 
+* At first, it was determined that roughly 61% of registered 911 calls had Initial Type Groups (the category of crime code determined by the dispatcher when they receive the call) and Event Clearance Group (the clearance code, a crime code from the same list, that the officer filing a report at the scene fills it) that did not match.
+* We realized that there was some important data cleaning we neglected to do: in many cases, the crime codes were actually the same before and after an officer arrived at the scene, but the Group and Subgroup had been swapped, we assume due to clerical error. To test what effect this had, we chose to assume that all the groups and subgroups were swapped and ran the same code after swapping them. We found only 30% of the results were actually mismatched, assuming all rows suffered from the error.
+* It may be that the true number lies between the two percentages, since there’s not a good way to tell whether the data points were swapped or if they simply don’t match for every row
+* After reviewing these findings, we’re conflicted about how important the rate of mismatches actually is. There are any number of reasons why a regular citizen wouldn’t know the exact language the police use to classify crimes, so it might make sense that many calls will be misclassified. Also, the 911 dispatcher likely deals with a large number of calls at any given time, which might lead to a large margin of error. We don’t think it’s unreasonable to assume that the most reliable description for which crime occurred at a given location will be entered by the police officers who respond to the call and assess the situation. 
