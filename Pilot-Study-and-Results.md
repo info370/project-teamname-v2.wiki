@@ -10,7 +10,7 @@ Results:
 ## Can a general trend be found of when certain types of crimes occur, and can that be used to inform the public of areas to avoid at certain times?
 Uncertainty: The data available exists as 911 dispatches and initial police reports. That means the alleged crimes detailed in these reports are described and classified either by the person calling 911 or the opinion of the officer who is dispatched, meaning the data may misrepresent if there was a crime and what the crime was.
 
-Pilot Study: Seattle Crime Data: we focused on the first bullet point regarding mismatches in reporting crimes via 911 between the caller and the office. see R notebook in repo
+Pilot Study: See Rnotebook in Repo.
 
 Results: 
 * At first, it was determined that roughly 61% of registered 911 calls had Initial Type Groups (the category of crime code determined by the dispatcher when they receive the call) and Event Clearance Group (the clearance code, a crime code from the same list, that the officer filing a report at the scene fills it) that did not match.
