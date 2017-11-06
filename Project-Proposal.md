@@ -23,9 +23,24 @@ This section of your proposal is an opportunity to think through the specific an
   * What are potential/expected results and how do they connect to your decision context?
 * What major challenges do you anticipate?
 
-## Section 3: Logistics
-Remember that almost anything will turn out to be harder and more time-consuming than you expect. Try to arrange your project so that there are intermediate milestones that can serve as alternative finishing points, in case you don't get to the end. It will be much better to turn in a polished version of a small-scale project than to find yourself at the end of the term with a three-quarters implemented system of great depth and scope.
+## Logistics
 
-* Include a plan with at least 4 steps, and indicate your internal deadlines for each of those steps.
-* Define the division of responsibility between group members.
-* Identify 1-3 "risks" to your project and how you plan to mitigate them. That is, what things do you think might turn out to be more difficult than planned? And how will you mitigate these risks?
+### Tasks and Due Dates
+* Identify data sources required for analysis, and collect the data through scraping: Due 11/15
+* Perform any data cleaning necessary and compile the cleaned data into a database: Due 11/25
+* Create any exploratory visualizations of the data needed and perform preliminary analysis: Due 11/29
+* Prepare mockups of the final artifact: Due 12/3
+* Plan and prepare presentation: Due 12/3
+* Complete final artifact: Due 12/8
+
+### Assignments
+Below is a breakdown of responsibilities for each team member. These are not explicitly task based assignments, but rather based on the type of work for each task listed above.
+* Govind: API research & Backend development
+* Jon: Gather additional data sources & frontend development
+* Kinsley: Data cleaning, manipulation & management, & data API
+* Nathan: Data scraping & frontend development
+* Tyler: API research & Backend development
+
+
+### Risks
+This project has the potential to be quite huge and complex. It is possible that our proposed final artifact exceeds the scope of a quarter, as it is rather ambitious and may require a fair deal of technical knowledge. To mitigate the risk of not having a final artifact at the end of the project sprint, we have introduced the intermediate step of creating exploratory visualizations and performing analysis with the data. This in itself could be presented as the final product, as it will provide insights in regards to potential crime hotspots and might suggest trends. The only part this would not capture of the proposed artifact is the automated route suggestion based on our research.
