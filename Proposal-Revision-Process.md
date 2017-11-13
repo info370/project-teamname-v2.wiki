@@ -1,8 +1,8 @@
 # Project Proposal Revisions
 ## Feedback Evaluation
-TODO: Create a new page in your wiki titled "Proposal Revision Process" and synthesize all the feedback you received. Try to capture and draw connections across all of the feedback you received, even if you don't initially believe that you will find the feedback useful.
 
-For ease of access, all feedback we received has been included below.
+For ease of access, all feedback we received has been included below. The key takeaways are listed from each groups feedback.
+
 #### CUPS
 ###### Project Description:
 - as you mentioned, a large scope requires sub goals in case you don't complete the initial plan, maybe elaborate on exactly what the deliverables for subgoals would be
@@ -132,16 +132,12 @@ My main question after reading your proposal is what specific area your project 
 - Introduce subgoals and make sure to work with APIs and other tools early to insure that we finish in a timely fashion.
 
 ## Feedback Integration
-TODO: In your "Proposal Revision Process" wiki page, explain your justification for including or excluding the feedback you have received.
 
 We believe that all concerns about the scope of our project are entirely justified. While an exciting and potentially very useful project, our "danger area and route planner" application may be too daunting to create in the limited time we have left. We will cut down on our vision a little bit, but we will still complete an application as our end goal, not an API as some others have suggested.
 
 Accuracy and understanding is always key, both in the creation and in the implementation of any app. We will discuss how to optimize safety; as of currently, we will likely weigh this using crime rate within x miles of an area with an additional factor being the "violence" of said crime, such as "drug possession" being low and "murder" being high. The topic of what specific "area" we will cover in our application was also raised, and we will need to decide upon and justify a certain "x mile" walk from campus. Finally, we will expand the application to include all times, and not mention specifically "night times". Quite frankly, we realize now we should not have made that distinction in the first place: crime can occur at any time, and it would not be too burdensome to include both day and night in our application.
 
 There are some comments about the structures of our goals that we agree with and disagree with. We agree that additional deliverables should be implemented, such as a modeling checkpoint, as they help with keeping us on a schedule with our deliverables, ensuring we aren't overwhelmed in the final hours of our project. Our revised proposal will have multiple artifacts, with our "final artifact" being the last deliverable. By structuring it this way, we can keep all of our initial goals from our very large scope, while still having a decent artifact to turn in if things do not progress as planned. As a result, we do not need to cut any of our goals as was previously suggested.
-
-## Revision
-TODO: Create a new page in your wiki titled "Revised Project Proposal" (or something equivalent) and write your revised proposal on that wiki page. It's ok if your copy directly from your original proposal (but not others'). Do NOT make edits directly onto your previous proposal. We want to see the change!
 
 ## Our Feedback Process
 The process we've gone through to determine which feedback to incorporate and which to let go has been fairly simple. Obviously the first step we took was to read through all of the responses we received. From there, we took the key points from each and compiled them into a list. Then we found that the majority of responses touched on at least one of two things: the scope of our final artifact, or the definition of the problem. This prompted a group discussion over these two topics, where we managed to come to a consensus on how to proceed, as outlined above.
