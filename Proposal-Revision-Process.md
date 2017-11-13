@@ -101,7 +101,8 @@ My main question after reading your proposal is what specific area your project 
 #### Summary/Synthesis
 - Many, MANY statements about our scope being too large. 
 - We may want to cut down our goal number, define time/area better. Both have to do with improving precision.
-- Make our end game tinier, maybe an API or smaller app, and then work on it more later if we can.
+- Make our end game tinier, maybe an API or smaller app, and then work on it more later if we can. Introduce subgoals and make sure to work with APIs and other tools early to insure that we finish in a timely fashion.
+
 ## Feedback Integration
 TODO: In your "Proposal Revision Process" wiki page, explain your justification for including for excluding the feedback you have received.
 #### Scope/feasability
