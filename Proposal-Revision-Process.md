@@ -138,7 +138,18 @@ We believe that all concerns about the scope of our project are entirely justifi
 
 Accuracy and understanding is always key, both in the creation and in the implementation of any app. We will discuss how to optimize safety; as of currently, we will likely weigh this using crime rate within x miles of an area with an additional factor being the "violence" of said crime, such as "drug possession" being low and "murder" being high. The topic of what specific "area" we will cover in our application was also raised, and we will need to decide upon and justify a certain "x mile" walk from campus. Finally, we will expand the application to include all times, and not mention specifically "night times". Quite frankly, we realize now we should not have made that distinction in the first place: crime can occur at any time, and it would not be too burdensome to include both day and night in our application.
 
-There are some comments about the structures of our goals that we agree with and disagree with. We agree that additional deliverables should be implemented, such as a modeling checkpoint, as they help with keeping us on a schedule with our deliverables, insuring we aren't overwhelmed in the final hours of our project. Our revised proposal will have multiple artifacts, with our "final artifact" being the last deliverable. By structuring it this way, we can keep all of our initial goals from our very large scope, while still having a decent artifact to turn in if things do not progress as planned. As a result, we do not need to cut any of our goals as was previously suggested.
+There are some comments about the structures of our goals that we agree with and disagree with. We agree that additional deliverables should be implemented, such as a modeling checkpoint, as they help with keeping us on a schedule with our deliverables, ensuring we aren't overwhelmed in the final hours of our project. Our revised proposal will have multiple artifacts, with our "final artifact" being the last deliverable. By structuring it this way, we can keep all of our initial goals from our very large scope, while still having a decent artifact to turn in if things do not progress as planned. As a result, we do not need to cut any of our goals as was previously suggested.
 
 ## Revision
 TODO: Create a new page in your wiki titled "Revised Project Proposal" (or something equivalent) and write your revised proposal on that wiki page. It's ok if your copy directly from your original proposal (but not others'). Do NOT make edits directly onto your previous proposal. We want to see the change!
+
+## Our Feedback Process
+The process we've gone through to determine which feedback to incorporate and which to let go has been fairly simple. Obviously the first step we took was to read through all of the responses we received. From there, we took the key points from each and compiled them into a list. Then we found that the majority of responses touched on at least one of two things: the scope of our final artifact, or the definition of the problem. This prompted a group discussion over these two topics, where we managed to come to a consensus on how to proceed, as outlined above.
+
+Overall, the process we took may summed up as:
+ 1) Collection of feedback
+ 2) Finding common key points
+ 3) Discussion of takeaways and how to proceed
+ 4) Consensus and implementation
+
+Note that some feedback has been left aside; some suggestions, such as implementing our artifact as an API, were considered but not moved forward with. This was to stay in line with our team's highest level goal, which is to create a functional application that may answer our decision context. These suggestions will still be kept in mind, however, in case circumstances change. 
