@@ -98,6 +98,10 @@ My main question after reading your proposal is what specific area your project 
 - define the area we will cover
 - how will we define aspects of crime incidents.
 
+#### Summary/Synthesis
+- Many, MANY statements about our scope being too large. 
+- We may want to cut down our goal number, define time/area better. Both have to do with improving precision.
+- Make our end game tinier, maybe an API or smaller app, and then work on it more later if we can.
 ## Feedback Integration
 TODO: In your "Proposal Revision Process" wiki page, explain your justification for including for excluding the feedback you have received.
 #### Scope/feasability
