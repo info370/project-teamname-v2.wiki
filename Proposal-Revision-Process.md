@@ -65,6 +65,15 @@ My main question after reading your proposal is what specific area your project 
 
 ## Feedback Integration
 TODO: In your "Proposal Revision Process" wiki page, explain your justification for including for excluding the feedback you have received.
+#### Scope/feasability
+- Yea we need to think about the project scope...
+- application is still a goal
+#### Logistics
+- Introduce new deliverables to structure a better safety net in case of overoptimistic scope.
+- Create a step for modeling
+#### Decision Context
+- area around the udistrict limited to x mile walk from campus
+- expand time to all times as opposed to just night
 
 ## Revision
 TODO: Create a new page in your wiki titled "Revised Project Proposal" (or something equivalent) and write your revised proposal on that wiki page. It's ok if your copy directly from your original proposal (but not others'). Do NOT make edits directly onto your previous proposal. We want to see the change!
