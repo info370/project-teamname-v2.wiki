@@ -51,6 +51,7 @@ Overall your description is detailed and answers just about every question that 
 ##### Key Takeaways
 - Project scope is "pretty daunting"
 - Shrink size and expand as time allows.
+- Data is compelling, and final artifact seems useful
 
 #### JAAKT
 ###### Decision Context
