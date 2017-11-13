@@ -1,6 +1,67 @@
 # Project Proposal Revisions
 ## Feedback Evaluation
 TODO: Create a new page in your wiki titled "Proposal Revision Process" and synthesize all the feedback you received. Try to capture and draw connections across all of the feedback you received, even if you don't initially believe that you will find the feedback useful.
+#### CUPS
+###### Project Description:
+- as you mentioned, a large scope requires sub goals in case you don't complete the initial plan, maybe elaborate on exactly what the deliverables for subgoals would be
+- "Safety, Cost, Time, and Accessibility or Convenience?" If you don't have enough time to complete all of these optimizations, I suggest narrowing down to which optimizations are most feasible
+
+###### Techical Description:
+- well planned, ensure that you work with the pathfinding API well before due date perhaps to determine feasibility in 4 to 5 weeks if you continue with your scope
+
+###### Logistics:
+- tasks and due dates, if you decide to go with your preliminary analysis instead of full scope, add additional components that you can complete between the preliminary analysis time and the due date, to add some more complexity but not all the way to your full scope
+
+#### DataPlus
+Obviously, you all realize that the scope of which you are going for is quite large and have put into place a safety net of just at least completing "the intermediate step of creating exploratory visualizations and performing analysis with the data". Now the concept you have is phenomenal and if executed properly could not only be a very successful with UW students but with tourists as well. One suggestion that I have is to possibly redefine your overall goal so that it's not a complete application that answers all of the three questions but one that perfectly answers the first question of if the area where one is standing is safe. Answering the first question might be much more feasible within this quarter and then the next question would be simply answered based on a quick query of the persons time and coordinates to see if that area is safe or not at that time. Then, if you still have time, you can alter your goal once again and answer the third question, tho that would be the hardest to do. That way not only do you accomplish your goals within the class's timeframe but you wouldn't feel discoured if you didn't complete your initial goal even though you knew it might not work. Basically, I'm saying that you should discuss the other two questions until you complete the first one as to not cause discouragement. Otherwise, the proposal was well laid out and I wanted to also mention that using hotspots to convey areas of higher crime rates is a great choice as it will be very effective and easy to understand.
+
+#### Team Awesome Part II: The Rise of Suraj
+It sounds like your 370 project is going to be a lot of work with building an app and all. Are you already familiar with working with these APIs and do you know how you would be able to use them in conjunction with your data? Perhaps you should consider other stopping points, like making your own API for other people to work on top of.
+
+With a 60 day log, it seems like you would be making a more static map that might not account for things like the timing of incidents and other environmental factors.
+
+Maybe you would find it interesting to use Twitter data and identify dangerous places in a more dynamic and real time way.
+
+#### Fragile Families
+You are aware that your scope is pretty daunting, so I would try to center around a particular decision context that can be achieved during the quarter. Your proposal seems like you are going in a direction and feel like you will just figure out what you will end up turning in when the time comes. I would recommend writing about something small, and then if you have more time or that small thing leads to another, pursue that, instead of trying to cover every base and picking pieces from each as your final artifact.
+
+I think your data set is very interesting and I think your artifact will be useful. See if you can see when these crimes occur and if that data changes the route that the user should take (if they are walking home at 10pm vs 2am).
+
+Overall your description is detailed and answers just about every question that needed to be answered.
+
+#### JAAKT
+###### Decision Context
+I think you guys really understand the decision you are trying to inform, and the potential consequences of your project findings. When defining the most optimal route, it may also be interesting to take into account “safe areas” (i.e. well lit or public streets, locations near emergency telephones, etc.) into your calculation. As avoiding “crime” areas does not necessarily mean the path is “safe.” How you go about defining and optimizing “safety” will be a big aspect of your project. This is just an idea to consider.
+
+###### Technical Feasibility
+I would agree with your concerns that your project may be too large for the scope and duration of this class. Doing your analysis, creating heatmaps/visualizations, and working with Google Maps and pathfinding APIs is quite a lot to take on, with a lot of technical effort and learning. However, I think you guys understand this risk and have plans in place to mitigate it.
+
+If you do end up doing the automated route suggestion, I found this stackoverflow thread that may be useful: https://stackoverflow.com/questions/2440967/blacklisting-specific-roads-from-google-maps-mapquest
+It seems that the Google Maps API does not currently have a functionality for avoiding specific locations. But someone was able to find a workaround of avoiding a road, by iterating all paths that do not contain that road. This could be a potential piece in your model, if avoiding “risk” areas is how the suggested “safest route” will be generated. You can also generate “safe” routes, by adding additional points/destination to the directions, in order to force the path away from “risk” areas.
+
+Overall, really thorough and well-written proposal. I am excited to see the final product of your project.
+
+#### Data Seance
+###### Project Description
+- your decision context is strong, and I like how you've honed in on one target audience.
+- I feel like you kind of jumped into some higher level negative impacts of your analysis.
+- "What time of night would be the safest for me to travel?" <-- maybe generalize this to time broadly?
+- if you are going to focus at night time, then change the way you are presenting your proposal
+- "Our last subgoal would be how would we optimize the following aspects when considering a route: Safety, Cost, Time, and Accessibility or Convenience?" <-- I feel like this is more of a technical description or way of approaching modeling.
+- "create an application" <-- maybe outside of the scope of this class?
+
+###### Technical Description
+- You addressed the previous issue I had, so maybe move introducing the idea to here.
+- I think you've well explored the potential data sources, and hurdles you will have to face.
+- Maybe look to other places and see if you can apply different data to this same place?
+- Explore research that's already been done in this problem space?
+
+###### Logistics 
+- Your due dates are clear, but maybe include some time for modeling
+- Good idea for putting a visualization milestone in so you have some visual progress of what you've done.
+
+#### ES3
+My main question after reading your proposal is what specific area your project will cover. At some point, students live far enough away that they won't be walking home - you should define the borders of your target area. I'm also curious how you'll weight different aspects of the crime incidents to create a heat map, such as frequency, severity, number of people involved, etc.
 
 ## Feedback Integration
 TODO: In your "Proposal Revision Process" wiki page, explain your justification for including for excluding the feedback you have received.
