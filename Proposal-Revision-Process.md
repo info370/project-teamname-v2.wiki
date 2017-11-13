@@ -68,6 +68,7 @@ Overall, really thorough and well-written proposal. I am excited to see the fina
 ##### Key Takeaways
 - Define safe.
 - How we optimize safety is crucial.
+- Proposal seems thorough in most areas, risks are mitigated
 
 #### Data Seance
 ###### Project Description
@@ -92,6 +93,7 @@ Overall, really thorough and well-written proposal. I am excited to see the fina
 - generalize time
 - application outside scope of class?
 - different data to apply
+- Decision context is strong and target audience is well defined
 
 #### ES3
 My main question after reading your proposal is what specific area your project will cover. At some point, students live far enough away that they won't be walking home - you should define the borders of your target area. I'm also curious how you'll weight different aspects of the crime incidents to create a heat map, such as frequency, severity, number of people involved, etc.
