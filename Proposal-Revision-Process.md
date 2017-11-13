@@ -115,6 +115,7 @@ My main question after reading your proposal is what specific area your project 
 - My recommendation on ordering of tasks here: 1) make a map of incidents. 2) make a model of incidents by area, leaving some data out for validation (given area, predict crime rate) 3) try different aggregations for spatial data (eg street vs. block, etc), to define the "areas" for the map in 2).
 
 ##### Key Takeaways
+- Decision Context is strong.
 - Some logistics/data may be difficult to compile, recommendation is to go to UWPD to see how data can be compiled.
 - Data compilation can be more complex, have different factors such as "well lit areas" and others.
 - Need to flesh out tasks assigned to team members and divide them further into subtasks.
