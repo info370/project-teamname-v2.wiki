@@ -16,7 +16,7 @@ For ease of access, all feedback we received has been included below.
 
 ##### Key Takeaways
 - Project scope is large. Introduce additional subgoal deliverables.
-- Additional due dates to assist with above point.
+- Additional due dates to assist with above point, though execution is well planned.
 - API knowledge.
 - "Safety, Cost, Time, and Accessibility or Convenience?" Focus on one.
 
@@ -24,6 +24,7 @@ For ease of access, all feedback we received has been included below.
 Obviously, you all realize that the scope of which you are going for is quite large and have put into place a safety net of just at least completing "the intermediate step of creating exploratory visualizations and performing analysis with the data". Now the concept you have is phenomenal and if executed properly could not only be a very successful with UW students but with tourists as well. One suggestion that I have is to possibly redefine your overall goal so that it's not a complete application that answers all of the three questions but one that perfectly answers the first question of if the area where one is standing is safe. Answering the first question might be much more feasible within this quarter and then the next question would be simply answered based on a quick query of the persons time and coordinates to see if that area is safe or not at that time. Then, if you still have time, you can alter your goal once again and answer the third question, tho that would be the hardest to do. That way not only do you accomplish your goals within the class's timeframe but you wouldn't feel discoured if you didn't complete your initial goal even though you knew it might not work. Basically, I'm saying that you should discuss the other two questions until you complete the first one as to not cause discouragement. Otherwise, the proposal was well laid out and I wanted to also mention that using hotspots to convey areas of higher crime rates is a great choice as it will be very effective and easy to understand.
 
 ##### Key Takeaways
+- Decision Context is awesome, can be useful for UW students and tourists as well. 
 - Project scope is large
 - Simplify app to answer one question well as opposed to 3 with reduced exactness.
 
