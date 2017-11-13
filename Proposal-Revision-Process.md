@@ -100,20 +100,16 @@ My main question after reading your proposal is what specific area your project 
 
 #### Summary/Synthesis
 - Many, MANY statements about our scope being too large. 
-- We may want to cut down our goal number, define time/area better. Both have to do with improving precision.
-- Make our end game tinier, maybe an API or smaller app, and then work on it more later if we can. Introduce subgoals and make sure to work with APIs and other tools early to insure that we finish in a timely fashion.
+- We may want to cut down our goal number, define time/area/safety and other terms better. Both have to do with improving precision.
+- Make our end game tinier, maybe an API or smaller app, and then work on it more later if we can. 
+- Introduce subgoals and make sure to work with APIs and other tools early to insure that we finish in a timely fashion.
 
 ## Feedback Integration
-TODO: In your "Proposal Revision Process" wiki page, explain your justification for including for excluding the feedback you have received.
-#### Scope/feasability
-- Yea we need to think about the project scope...
-- application is still a goal
-#### Logistics
-- Introduce new deliverables to structure a better safety net in case of overoptimistic scope.
-- Create a step for modeling
-#### Decision Context
-- area around the udistrict limited to x mile walk from campus
-- expand time to all times as opposed to just night
+TODO: In your "Proposal Revision Process" wiki page, explain your justification for including or excluding the feedback you have received.
+
+We believe that all concerns about the scope of our project are entirely justified. While an exciting and potentially very useful project, our "danger area and route planner" application may be too daunting to create in the limited time we have left. We will cut down on our vision a little bit, but we will still complete an application as our end goal, not an API as some others have suggested.
+Accuracy and understanding is always key, both in the creation and in the implementation of any app. We will discuss how to optimize safety; as of currently, we will likely weigh this using crime rate within x miles of an area with an additional factor being the "violence" of said crime, such as "drug possession" being low and "murder" being high. The topic of what specific "area" we will cover in our application was also raised, and we will need to decide upon and justify a certain "x mile" walk from campus. Finally, we will expand the application to include all times, and not mention specifically "night times". Quite frankly, we realize now we should not have made that distinction in the first place: crime can occur at any time, and it would not be too burdensome to include both day and night in our application.
+There are some comments about the structures of our goals that we agree with and disagree with. We agree that additional deliverables should be implemented, such as a modeling checkpoint, as they help with keeping us on a schedule with our deliverables, insuring we aren't overwhelmed in the final hours of our project. While we discussed our scope being too large previously,  I don't believe we will cut down on any of our initial goals. They are all crucial to the application's success: we want to know when and where it is safe to travel.
 
 ## Revision
 TODO: Create a new page in your wiki titled "Revised Project Proposal" (or something equivalent) and write your revised proposal on that wiki page. It's ok if your copy directly from your original proposal (but not others'). Do NOT make edits directly onto your previous proposal. We want to see the change!
