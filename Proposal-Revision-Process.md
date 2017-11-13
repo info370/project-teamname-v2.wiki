@@ -98,6 +98,28 @@ My main question after reading your proposal is what specific area your project 
 - define the area we will cover
 - how will we define aspects of crime incidents.
 
+#### Greg's Feedback
+##### Project Description
+- Any other crime log information would be very good to have, besides arrests. Especially to get any seasonal trends.
+- One challenge here is that it is hard to account for the level of foot traffic in an area. For example, there might be a very dangerous part of UDistrict, where if you walk there, you always get robbed - but no one almost ever walks there, so there are few reported crimes. On the other extreme, a relatively safe area might be traversed by everyone, so even with a low crime rate, the absolute number of incidents is high. You might be able to use a prior distribution here for foot traffic and subjectively set it for different areas.
+- Might be an api for [compiling bus locations] with google maps.
+
+##### Technical Description
+- Try to meet with UWPD - walk to their office - and talk about getting this data for this purpose, in some form Having a mock up application may help make them more interested.
+- Maybe also consider using data like "well lit or not" and other factors traditionally seen to correlate with crime / conventional wisdom. You could make that part of your model.
+
+##### Logistics
+- Should add more details here to estimate feasibility. Tasks are above but not with the timing information.
+- Flesh out details here and make the tasks more concrete - for example, with what datasets and assign tasks to specific team members / sets of them. Without this it is hard to evaluate the feasibility of the project. The points in the plan you have are good - keep them - but make them concrete and describe how you will do each one.
+- Start creating routing application as mobile app or mobile website, just use google maps to do the directions without modification. See if there is an open source app you can leverage.
+- My recommendation on ordering of tasks here: 1) make a map of incidents. 2) make a model of incidents by area, leaving some data out for validation (given area, predict crime rate) 3) try different aggregations for spatial data (eg street vs. block, etc), to define the "areas" for the map in 2).
+
+##### Key Takeaways
+- Some logistics/data may be difficult to compile, recommendation is to go to UWPD to see how data can be compiled.
+- Data compilation can be more complex, have different factors such as "well lit areas" and others.
+- Need to flesh out tasks assigned to team members and divide them further into subtasks.
+
+
 #### Summary/Synthesis
 - Many, MANY statements about our scope being too large. 
 - We may want to cut down our goal number, define time/area/safety and other terms better. Both have to do with improving precision.
