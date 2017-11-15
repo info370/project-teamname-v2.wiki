@@ -47,7 +47,7 @@ Major challenges we anticipate include finding out how to successfully use the d
            - “Finding of path”, drawing of path on map: Jon and Nathan
        - Report the ‘risk factor’ from the model for waypoints that are significantly at risk
            - Creation and integration of model: Kinsley, Tyler, Govind
-    - Final artifact, stage 2 (Final deliverable: Working application/webpage)
+   - Final artifact, stage 2 (Final deliverable: Working application/webpage)
            - Use the model to iteratively exclude waypoints and calculate new paths until the risk factor for each waypoint is below a threshold: All team members 
 
 ## Risks
