@@ -48,7 +48,7 @@ Major challenges we anticipate include finding out how to successfully use the d
        - Report the ‘risk factor’ from the model for waypoints that are significantly at risk
            - Creation and integration of model: Kinsley, Tyler, Govind
    - Final artifact, stage 2 (Final deliverable: Working application/webpage)
-           - Use the model to iteratively exclude waypoints and calculate new paths until the risk factor for each waypoint is below a threshold: All team members 
+       - Use the model to iteratively exclude waypoints and calculate new paths until the risk factor for each waypoint is below a threshold: All team members 
 
 ## Risks
 This project has the potential to be quite huge and complex. It is possible that our proposed final artifact exceeds the scope of a quarter, as it is rather ambitious and may require a fair deal of technical knowledge. To mitigate the risk of not having a final artifact at the end of the project sprint, we have introduced the intermediate step of creating exploratory visualizations and performing analysis with the data. This in itself could be presented as the final product, as it will provide insights in regards to potential crime hotspots and might suggest trends. The only part this would not capture of the proposed artifact is the automated route suggestion based on our research.
