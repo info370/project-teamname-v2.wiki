@@ -9,6 +9,7 @@
     - This is not covered in class
 ## Project scope
 - Yes the scope is pretty big, so what will we prioritize?
+- Layers + iteration; small and reasonable. Get them to a point where we have a result
 
 ## Expectations of project deliverables
 - We need to inform people of WHAT they are avoiding e.g. traffic accidents vs mugging: People will react differently to either.
