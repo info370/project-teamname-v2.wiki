@@ -1,7 +1,7 @@
 # Mentor Meeting Notes
 
 ## Clarifications made in meeting
-- General Guidlines
+- General Guidelines
     - Iterate to Success
     - Well defined and unambiguous scope
     - Keep moving forward
