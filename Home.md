@@ -1,5 +1,4 @@
-Link to Shiny App: [https://kinstran.shinyapps.io/ShinyApp/]
-
+Link to Shiny App: https://kinstran.shinyapps.io/ShinyApp/
 # Potential Final Project Questions
 ## Constraints
 1.  It should be a small question, not requiring a massive, complex answer.
