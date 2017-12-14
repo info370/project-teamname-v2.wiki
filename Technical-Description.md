@@ -106,6 +106,8 @@ We decided to also investigate if bus stops had an impact on the frequency of cr
 
 ![proximity to bus stops](imgs/busStops.png)
 
-What does this show? Comparing these results to the clusters shows that these stops often fall into close proximity of the crime hotspots identified in the clustering. Unfortunately, its difficult to say if this is a result of the bus stops, or if the bus stops just happen to fall in the area. Further analysis would be required, but it could be rather difficult to isolate this as a factor. 
+What does this show? Comparing these results to the clusters shows that these stops often fall into close proximity of the crime hotspots identified in the clustering. The one exception to this is the stop near Children's Hospital on Sand Point Way. When clustering, no center occurred near this point, however, looking at all the data plotted by time, one can see that crimes are occurring here in every time range. The clusters are likely pulled away as a result of the high density of crimes near the Ave.
+
+Unfortunately, its difficult to say if the proximity of these bus stops to the clusters is a result of the bus stops themselves, or if the bus stops just happen to fall in the clusters. Further analysis would be required, but it could be rather difficult to isolate this as a factor. 
 
 # Future Work
