@@ -140,9 +140,7 @@ As mentioned earlier, we were curious as to wether crisis reports would skew our
 ##### Early Morning
 ![](imgs/cc-earlyMorning.png)
 
-As one can see, removing the crisis reports shifted the clusters, giving a closer approximation of where incidents were occurring. That said, there is still quite a bit of room for improvement on the implementation of clustering. As demonstrated in the maps, the density of crimes near the Ave pulled the clusters in substantially. This means that incidents on the outside edges of our area probably lie in different clusters that lie outside of our 2600 meter radius.
-
-
+As one can see, removing the crisis reports shifted the clusters, giving a closer approximation of where incidents were occurring. That said, there is still quite a bit of room for improvement on the implementation of clustering. As demonstrated in the maps, the density of crimes near the Ave pulled the clusters in substantially. This means that incidents on the outside edges of our area probably lie in different clusters that lie outside of our 2600 meter radius. It would be interesting to expand our area of analysis, and see how the clustering works with more points.
 
 ### Proximity
 We decided to also investigate if bus stops had an impact on the frequency of incidents. To perform this analysis, we calculated the distance from each incident recorded to each bus stop within our 2600 meter radius of Red Square. We then filtered the result to find the bus stops that had at least 1 incident within a 20 meter radius of it. Of the 297 bus stops within 2600 meters of Red Square, 49 had a incident within 20 meters. We took it a step further and identified the most dangerous stops based on number of incidents within close proximity. These are depicted on the map below.
@@ -161,3 +159,14 @@ When we plotted all the incidents for each time period, we noticed something int
 To our surprise, incidents seem to be normally distributed around the afternoon period. Our original intuition told us that there would be more at night, but this is not the case. So are you at more risk during the night time? Maybe not...
 
 # Future Work
+This exploration has provided us with some interesting insights so far, but it should not stop here. There is substantial room for improvement and further development
+
+There is a great deal that the bus stop analysis could be expanded in efforts to determine if there really is a relationship between bus stops and incidents. Do they make an area more safe, or less safe? The tricky part would be isolating the interplay to identify what the trend is.
+
+The clustering could and should be refined, and expanded to a larger portion of the city. By including a larger area, the clustering should theoretically improve, and might lead to better insights. Furthermore, this is only a year's worth of data, but the city provides much more. How do clusters change between years? If they do change, could we relate this to the development of the city?
+
+As far as are you more at risk at night, well, there's a lot more research that needs to be done first. The incidents should be broken down by type. It might be there are more incidents during the day, but the more violent ones happen at night. Furthermore, it could be the larger amount of people out during the day relates to more incidents.
+
+When we started this project, our goal was to create a routefinding app, that would make suggestions on a fancy algorithm that calculated risk on a number of factors. Ultimately, that ended up being substantially out of the scope of this class, but is it still possible in the future? Based on our analysis, there is reason to believe time of day does have a significant impact as to how many incidents occur and where they occur. Additionally, there might be bus stops that are more at risk than others.
+
+We did look into the Google Maps API, and the technology is there to routefind based on a set of points to avoid. Granted it would take a lot of processing power to iterate through all the possibilities. Theoretically though, if the risk algorithm existed, it would be possible. Maybe when this whole college thing blows over, we can come back and take a look at it. Only time will tell. 
