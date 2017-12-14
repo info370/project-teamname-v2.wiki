@@ -159,7 +159,7 @@ When we plotted all the incidents for each time period, we noticed something int
 To our surprise, incidents seem to be normally distributed around the afternoon period. Our original intuition told us that there would be more at night, but this is not the case. So are you at more risk during the night time? Maybe not...
 
 # Future Work
-This exploration has provided us with some interesting insights so far, but it should not stop here. There is substantial room for improvement and further development
+This exploration has provided us with some interesting insights so far, but it should not stop here. There is substantial room for improvement and further development, and the above is just as far as we were able to get in a couple weeks.
 
 There is a great deal that the bus stop analysis could be expanded in efforts to determine if there really is a relationship between bus stops and incidents. Do they make an area more safe, or less safe? The tricky part would be isolating the interplay to identify what the trend is.
 
