@@ -1,13 +1,23 @@
 # Decision Context
 Pedestrian safety and personal crime have always been issues for urban centers, and the city of Seattle is no exception. In particular, there is an enormous population of students at the University of Washington (28% commute by foot, 7% by bike) who commute to and from campus on foot. As members of this population ourselves, our decision context focuses around what to do when faced with the decision “What’s the safest route home.” In order to find the optimal path to walk from A to B, a decision should be made of where to walk based on the factors that are most important to pedestrian safety.
 
-## Data
-We used data from the City of Seattle and City of Seattle Police Department. Our primary data set comprises roughly 1 year's worth of 911 incident response data made available by SPD. In this data set, there is an entry for each incident reported. Each entry includes information indicating the classification of the crime reported, where it was reported, when it was cleared, and in some cases, an at scene time is also provided. Additionally, we were able to obtain data from University of Washington Police Department beyond the 60 day crime log that they make publicly available on their website, however, due to the limited information provided for each entry, we were unable to effectively include the UWPD data in our analyses.
+# Data
+Our primary data set comprises roughly 1 year's worth of 911 incident response data made available by SPD. In this data set, there is an entry for each incident reported. Each entry includes information indicating the classification of the crime reported, where it was reported, when it was cleared, and in some cases, an at scene time is also provided. You can access the SPD data [here]("https://data.seattle.gov/Public-Safety/Seattle-Police-Department-911-Incident-Response/3k2p-39jp")
+
+We also made use of bus stop location data provided by the City of Seattle. This set included the stop ID, name, and location of each bus stop in Seattle. You can download this data [here]("http://metro.kingcounty.gov/GTFS/")
+
+Additionally, we were able to obtain data from University of Washington Police Department beyond the 60 day crime log that they make publicly available on their website, however, due to the limited information provided for each entry, we were unable to effectively include the UWPD data in our analyses. This is because we wanted to focus on time of crime and location. In the UWPD data, an exact time of the report was not given, just a time range for the crime. Since we were basing our time analysis on report time, there was not a graceful way of introducing the UWPD data into the mix. Furthermore, locations were provided as addresses as opposed to latitude and longitude. There are APIs that facilitate the conversion process, but the addresses were not in a consistent format which meant it was difficult to automate the process.
+
+The UWPD 60 day log is available [here]("http://police.uw.edu/crimedata/60daylog/")
+
+
 
 # Method
 Time is a huge factor when discussing pedestrian safety in an area, or so we’re told. Common wisdom states that night time is more dangerous than day time, but is this even true? When do crimes get reported, and how does that change where the centers of crime are located. We decided to look at a year’s worth of SPD data in order to gain some insight.
 
-### Data Preparation
+### Data Preparation & Cleaning
+
+#### SPD
 ![allCrimes](imgs/allCrimes.png)
 
 First of, we wanted to make sure we used as much data as possible. Using reports for all years on record would have been ideal, but the full data set was too large to handle easily. Instead, we decided to use just the past year’s worth, from November 1st, 2016, all the way to October 31, 2017. That insured that we were analyzing a full year’s worth of data, and that most, if not all incidences were closed at the time of our analysis, and therefore included in the data set. We filtered the data down to the following crime types that we identified as potentially pertaining to pedestrians:
@@ -19,6 +29,13 @@ First of, we wanted to make sure we used as much data as possible. Using reports
 - Fight disturbance
 - Crisis complaint - general
 - Armed robbery
+
+Next, we performed a distance computation to calculate the distance from a point we decided to center our analysis on. Since our target area was that which is within walking distance of the University of Washington, we decided to use the center of Red Square as our center. We then filtered the data down to that which is within 2600 meters of Red Square which is roughly 1.5 miles away. Both of these values are arbitrary, but it allowed us to focus our analysis on a smaller set of the data, that has significance for us. We used the Vincenty Formula to calculate the distances, which factors in the curvature of the earth.
+
+Apart from filtering, there was no need to clean the SPD data, as it is quite complete. There are some rows that are missing an element, but leaving these entries in did not have a significant impact on our analysis.
+
+#### Bus Stops
+We performed the same distance computation on the bus stop dataset and filtered it to stops that exist within the same distance of Red Square as defined. No data cleaning was required as this dataset is complete.
 
 ### Verify Time Independence
 Before we proceeded, we wanted to determine whether or not the time of year had any meaningful effect on the number of observations. If several months had demonstrated much higher crime rates than others, it may have skewed the results of any analysis we did. For this reason, we decided to examine the distribution of crimes per month for the last year.
@@ -37,6 +54,8 @@ Next, we looked at the distribution of crimes across the categories we identifie
 As seen above, there were significant differences in the types of crimes that were reported, with Crisis Complaints comprising a large number of them. This could simply be due to a large number of mental health crisises in the U-District. More likely, however, officers are unsure of what to classify a crime in an incident report and they simply choose a catch all category that comes closest to describing what happened. Regardless, this uneven distribution meant that when we performed the clustering, we would need to be careful to account for the significant weight these crimes would inflict upon the cluster centers.
 
 ### Clustering
+
+
 To perform our clustering, we leveraged the functions defined in the following code snippets:
 ```R
 #extract the lat and long from a dataframe, and run kmeans on it
@@ -80,3 +99,5 @@ plot.cluster.sizes <- function(x) {
 ![proximity to bus stops](imgs/busStops.png)
 297 total stops and 49 with more than 1 crime within
 ### Time of day
+
+# Future Work
