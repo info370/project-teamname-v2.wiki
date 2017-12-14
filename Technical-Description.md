@@ -49,7 +49,7 @@ Next, we looked at the distribution of crimes across the categories we identifie
 
 ![crime types](imgs/crimeTypes.png)
 
-As seen above, there were significant differences in the types of crimes that were reported, with Crisis Complaints comprising a large number of them. This could simply be due to a large number of mental health crisises in the U-District. More likely, however, officers are unsure of what to classify a crime in an incident report and they simply choose a catch all category that comes closest to describing what happened. Regardless, this uneven distribution meant that when we performed the clustering, we would need to be careful to account for the significant weight these crimes would inflict upon the cluster centers.
+As seen above, there were significant differences in the types of crimes that were reported, with Crisis Complaints comprising a large number of them. This could simply be due to a large number of mental health crises in the U-District. More likely, however, officers are unsure of what to classify a crime in an incident report and they simply choose a catch all category that comes closest to describing what happened. Regardless, this uneven distribution meant that when we performed the clustering, we would need to be careful to account for the significant weight these crimes would inflict upon the cluster centers.
 
 ### Clustering
 To perform the bulk of our analysis, we decided to leverage a k means clustering algorithm. K means clustering is a type of unsupervised learning that can identify groupings in a dataset that occur organically, as opposed to being defined. The idea was that we could use clustering to identify potential hotspots of crimes. Using this, we could investigate the way the clusters moved under different circumstances. Additionally, using clusters removed the risk of identifying a particular address as dangerous, and instead specifying a region.
@@ -91,11 +91,21 @@ plot.cluster.sizes <- function(x) {
 }
 ```
 
-*TODO*
 # Results
-### Proximity
-![proximity to bus stops](imgs/busStops.png)
-297 total stops and 49 with more than 1 crime within
 ### Time of day
+We subdivided the 24 hour day into 6 categories
+- Morning: 6:00 to 10:00
+- Mid Day: 10:00 to 14:00
+- Afternoon: 14:00 to 18:00
+- Evening: 18:00 to 22:00
+- Night: 22:00 to 2:00
+- Early Morning: 2:00 to 6:00
+
+### Proximity
+We decided to also investigate if bus stops had an impact on the frequency of crimes. To perform this analysis, we calculated the distance from each crime recorded to each bus stop within our 2600 meter radius of Red Square. We then filtered the result to find the bus stops that had at least 1 crime within a 20 meter radius of it. Of the 297 bus stops within 2600 meters of Red Square, 49 had a crime within 20 meters. We took it a step further and identified the most dangerous stops based on number of crimes within close proximity. These are depicted on the map below.
+
+![proximity to bus stops](imgs/busStops.png)
+
+What does this show? Comparing these results to the clusters shows that these stops often fall into close proximity of the crime hotspots identified in the clustering. Unfortunately, its difficult to say if this is a result of the bus stops, or if the bus stops just happen to fall in the area. Further analysis would be required, but it could be rather difficult to isolate this as a factor. 
 
 # Future Work
