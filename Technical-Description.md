@@ -10,8 +10,6 @@ Additionally, we were able to obtain data from University of Washington Police D
 
 The UWPD 60 day log is available [here]("http://police.uw.edu/crimedata/60daylog/")
 
-
-
 # Method
 Time is a huge factor when discussing pedestrian safety in an area, or so we’re told. Common wisdom states that night time is more dangerous than day time, but is this even true? When do crimes get reported, and how does that change where the centers of crime are located. We decided to look at a year’s worth of SPD data in order to gain some insight.
 
@@ -54,9 +52,9 @@ Next, we looked at the distribution of crimes across the categories we identifie
 As seen above, there were significant differences in the types of crimes that were reported, with Crisis Complaints comprising a large number of them. This could simply be due to a large number of mental health crisises in the U-District. More likely, however, officers are unsure of what to classify a crime in an incident report and they simply choose a catch all category that comes closest to describing what happened. Regardless, this uneven distribution meant that when we performed the clustering, we would need to be careful to account for the significant weight these crimes would inflict upon the cluster centers.
 
 ### Clustering
+To perform the bulk of our analysis, we decided to leverage a k means clustering algorithm. K means clustering is a type of unsupervised learning that can identify groupings in a dataset that occur organically, as opposed to being defined. The idea was that we could use clustering to identify potential hotspots of crimes. Using this, we could investigate the way the clusters moved under different circumstances. Additionally, using clusters removed the risk of identifying a particular address as dangerous, and instead specifying a region.
 
-
-To perform our clustering, we leveraged the functions defined in the following code snippets:
+To perform our k means clustering, we leveraged the functions defined in the following code snippets below:
 ```R
 #extract the lat and long from a dataframe, and run kmeans on it
 # x = one of our dataframes
