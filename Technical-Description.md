@@ -140,7 +140,9 @@ As mentioned earlier, we were curious as to wether crisis reports would skew our
 ##### Early Morning
 ![](imgs/cc-earlyMorning.png)
 
-As one can see, removing the crisis reports shifted the clusters, giving a closer approximation of where incidents were occurring
+As one can see, removing the crisis reports shifted the clusters, giving a closer approximation of where incidents were occurring. That said, there is still quite a bit of room for improvement on the implementation of clustering. As demonstrated in the maps, the density of crimes near the Ave pulled the clusters in substantially. This means that incidents on the outside edges of our area probably lie in different clusters that lie outside of our 2600 meter radius.
+
+
 
 ### Proximity
 We decided to also investigate if bus stops had an impact on the frequency of incidents. To perform this analysis, we calculated the distance from each incident recorded to each bus stop within our 2600 meter radius of Red Square. We then filtered the result to find the bus stops that had at least 1 incident within a 20 meter radius of it. Of the 297 bus stops within 2600 meters of Red Square, 49 had a incident within 20 meters. We took it a step further and identified the most dangerous stops based on number of incidents within close proximity. These are depicted on the map below.
@@ -150,5 +152,12 @@ We decided to also investigate if bus stops had an impact on the frequency of in
 What does this show? Comparing these results to the clusters shows that these stops often fall into close proximity of the incident hotspots identified in the clustering. The one exception to this is the stop near Children's Hospital on Sand Point Way. When clustering, no center occurred near this point, however, looking at all the data plotted by time, one can see that incidents are occurring here in every time range. The clusters are likely pulled away as a result of the high density of incidents near the Ave.
 
 Unfortunately, its difficult to say if the proximity of these bus stops to the clusters is a result of the bus stops themselves, or if the bus stops just happen to fall in the clusters. Further analysis would be required, but it could be rather difficult to isolate this as a factor.
+
+### Debunking the myth...
+When we plotted all the incidents for each time period, we noticed something interesting, something we did not expect to find: the afternoon map seemed to have the largest density of crimes. We decided to investigate this just a bit further by creating a histogram of the incidents per time period:
+
+![debunked](imgs/crimesByTime.png)
+
+To our surprise, incidents seem to be normally distributed around the afternoon period. Our original intuition told us that there would be more at night, but this is not the case. So are you at more risk during the night time? Maybe not...
 
 # Future Work
